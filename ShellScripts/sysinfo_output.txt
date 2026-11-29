@@ -1,0 +1,27 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Vihaan Parmar
+Roll Number: 2601730367
+Date: Sun Nov 29 12:17:05 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model:
+Model name:                              13th Gen Intel(R) Core(TM) i5-1335U
+Number of CPU Cores:
+Core(s) per socket:                      6
+Socket(s):                               1
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 3.7Gi
+Used Memory: 502Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+   4559 ps               200
+   4560 head             100
+   4548 sysinfo.sh      11.7
+
+======================================
+Report generated successfully.
+======================================
