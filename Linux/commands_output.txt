@@ -1,0 +1,59 @@
+total 120
+drwxr-x--- 12 vihaan_parmar vihaan_parmar  4096 Nov 29 09:01 .
+drwxr-xr-x  3 root          root           4096 Oct  6 16:00 ..
+-rw-------  1 vihaan_parmar vihaan_parmar 15240 Nov 29 09:01 .bash_history
+-rw-r--r--  1 vihaan_parmar vihaan_parmar   220 Oct  6 16:00 .bash_logout
+-rw-r--r--  1 vihaan_parmar vihaan_parmar  3903 Oct  6 17:19 .bashrc
+drwxr-x---  5 vihaan_parmar vihaan_parmar  4096 Oct  6 17:17 .cache
+drwxr-x---  4 vihaan_parmar vihaan_parmar  4096 Oct 21 07:24 .config
+-rw-r--r--  1 vihaan_parmar vihaan_parmar    89 Nov  3 04:18 .gitconfig
+drwxr-xr-x  2 vihaan_parmar vihaan_parmar  4096 Nov 29 08:49 .landscape
+-rw-------  1 vihaan_parmar vihaan_parmar    20 Nov 28 14:42 .lesshst
+drwx------  3 vihaan_parmar vihaan_parmar  4096 Oct  6 17:17 .local
+-rw-rw-r--  1 vihaan_parmar vihaan_parmar     0 Nov 29 08:49 .motd_shown
+-rw-r--r--  1 vihaan_parmar vihaan_parmar   807 Oct  6 16:00 .profile
+drwxr-xr-x  8 vihaan_parmar vihaan_parmar  4096 Nov 29 09:02 DeveloperPortfolio
+drwxr-xr-x  3 vihaan_parmar vihaan_parmar  4096 Oct 25 10:12 Downloads
+drwxr-xr-x  2 vihaan_parmar vihaan_parmar  4096 Oct 25 10:08 cse103_backups
+drwxr-xr-x  4 vihaan_parmar vihaan_parmar  4096 Nov  3 04:20 cse103_lab
+drwxr-xr-x  8 vihaan_parmar vihaan_parmar  4096 Nov 29 08:47 developer-portfolio
+drwxr-xr-x  3 vihaan_parmar vihaan_parmar  4096 Nov  8 04:44 git-recovery-test
+-rwxr-xr-x  1 vihaan_parmar vihaan_parmar 15952 Oct  7 17:04 program
+-rw-r--r--  1 vihaan_parmar vihaan_parmar   143 Oct  7 17:07 program.c
+-rw-r--r--  1 vihaan_parmar vihaan_parmar    32 Oct  7 17:08 program.py
+-rw-r--r--  1 vihaan_parmar vihaan_parmar   353 Oct 25 09:46 script1_hello.sh
+-rw-r--r--  1 vihaan_parmar vihaan_parmar  5645 Nov  7 18:30 users.json
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24516 15540 ?        Ss   02:22   0:19 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  02:22   0:01 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   02:22   0:00 init-watcher
+root           8  0.0  0.0   3852  2452 hvc0     Sl+  02:22   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          54  0.0  0.4  50648 18604 ?        S<s  02:22   0:11 /usr/lib/systemd/systemd-journald
+systemd+      87  0.0  0.3  22432 14476 ?        Ss   02:22   0:03 /usr/lib/systemd/systemd-resolved
+root          97  0.1  0.3  34760 12068 ?        Ss   02:22   0:57 /usr/lib/systemd/systemd-udevd
+root         116  0.0  0.0   2888  2016 ?        Ss   02:22   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         117  0.0  0.0   4472  3092 ?        Ss   02:22   0:01 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         443G  300G  144G  68% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            1.9G  192K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  532K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             443G  300G  144G  68% /mnt/c
+D:\              33G   21G   13G  62% /mnt/d
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           374M   12K  374M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       497Mi       3.0Gi       4.3Mi       259Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
